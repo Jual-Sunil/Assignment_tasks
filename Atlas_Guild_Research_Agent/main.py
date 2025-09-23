@@ -1,6 +1,4 @@
 from fastapi import FastAPI, Request
-from fastapi.staticfiles import StaticFiles
-from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from backend.api.base import base_router
 import os
@@ -33,8 +31,3 @@ async def server_error_handler(request: Request, exc):
         "error": "Internal server error",
         "reports": []
     })
-
-if __name__ == "__main__":
-    import uvicorn
-    from app.core.config import settings
-    uvicorn.run(app, host=settings.APP_HOST, port=settings.APP_PORT)
