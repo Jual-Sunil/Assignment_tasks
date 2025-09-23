@@ -88,7 +88,7 @@ from backend.database.session import engine
 Base.metadata.create_all(bind=engine)
 ```
 
-#OR
+# OR
 
 Initalize alembic and migrate the DB model to the postgresql database after tweaking the alembic env file.
 Already did it here so all you need to do is cd into the backend folder and migrate it using "alembic upgrade head"
